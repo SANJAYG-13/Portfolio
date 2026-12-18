@@ -1,0 +1,1090 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+/Outlines 9 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 17 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+/Annots [ 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R ]
+>>
+endobj
+5 0 obj
+<<
+/Length 10773
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 45.68504 786.378 cm
+q
+.043137 .239216 .568627 rg
+BT 1 0 0 1 0 4 Tm /F2 20 Tf 24 TL 200.8328 0 Td (SANJAY G) Tj T* -200.8328 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.68504 772.378 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL 79.76326 0 Td (Software Developer | Java | Spring Boot | REST APIs | React | MySQL) Tj T* -79.76326 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.68504 760.178 cm
+q
+BT 1 0 0 1 0 2.2 Tm 89.06276 0 Td 12.2 TL /F1 10 Tf 0 0 0 rg (Chennai, Tamil Nadu, India | ) Tj .043137 .239216 .568627 rg (gsanjay1326@gmail.com) Tj 0 0 0 rg ( | +91-9025727757) Tj T* -89.06276 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.68504 747.978 cm
+q
+BT 1 0 0 1 0 2.2 Tm 2.01775 0 Td 12.2 TL /F1 10 Tf .043137 .239216 .568627 rg (LinkedIn: linkedin.com/in/sanjay-g-5849662a7) Tj 0 0 0 rg ( | ) Tj .043137 .239216 .568627 rg (GitHub: github.com/SANJAYG-13) Tj 0 0 0 rg ( | ) Tj .043137 .239216 .568627 rg (Portfolio: sanjay26.netlify.app) Tj T* -2.01775 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.68504 729.978 cm
+q
+.043137 .239216 .568627 rg
+BT 1 0 0 1 0 2 Tm /F2 11 Tf 13 TL (PROFESSIONAL SUMMARY) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 728.178 cm
+q
+.8 w
+1 J
+.043137 .239216 .568627 RG
+n 0 0 m 503.9055 0 l S
+Q
+Q
+q
+1 0 0 1 45.68504 676.378 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 38.8 Tm /F1 10 Tf 12.2 TL (Software Developer with 1.5 years of professional experience building production Java applications with JDBC) Tj T* (and MySQL, plus full-stack projects using Spring Boot, REST APIs, JWT authentication and React. Strong) Tj T* (foundation in OOP, collections, multithreading and layered architecture. Seeking a Software Developer role to) Tj T* (build scalable, secure and maintainable applications.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 658.378 cm
+q
+.043137 .239216 .568627 rg
+BT 1 0 0 1 0 2 Tm /F2 11 Tf 13 TL (TECHNICAL SKILLS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 656.578 cm
+q
+.8 w
+1 J
+.043137 .239216 .568627 RG
+n 0 0 m 503.9055 0 l S
+Q
+Q
+q
+1 0 0 1 45.68504 641.378 cm
+q
+BT 1 0 0 1 0 2.2 Tm 12.2 TL /F2 10 Tf 0 0 0 rg (Languages:) Tj /F1 10 Tf ( Java, SQL, JavaScript) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 616.978 cm
+q
+BT 1 0 0 1 0 14.4 Tm 12.2 TL /F2 10 Tf 0 0 0 rg (Backend:) Tj /F1 10 Tf ( Spring Boot, Spring Framework \(IoC, Dependency Injection\), REST APIs, JDBC, JWT Authentication,) Tj T* (API Testing, MVC, Exception Handling) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 604.778 cm
+q
+BT 1 0 0 1 0 2.2 Tm 12.2 TL /F2 10 Tf 0 0 0 rg (Frontend:) Tj /F1 10 Tf ( React.js, Vite, HTML5, CSS3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 592.578 cm
+q
+BT 1 0 0 1 0 2.2 Tm 12.2 TL /F2 10 Tf 0 0 0 rg (Database:) Tj /F1 10 Tf ( MySQL, Database Design, Query Writing) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 580.378 cm
+q
+BT 1 0 0 1 0 2.2 Tm 12.2 TL /F2 10 Tf 0 0 0 rg (Core Java:) Tj /F1 10 Tf ( OOP, Collections, Multithreading, Stream API) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 568.178 cm
+q
+BT 1 0 0 1 0 2.2 Tm 12.2 TL /F2 10 Tf 0 0 0 rg (Tools:) Tj /F1 10 Tf ( Git, GitHub, Maven, Postman, Swagger, IntelliJ IDEA) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 550.178 cm
+q
+.043137 .239216 .568627 rg
+BT 1 0 0 1 0 2 Tm /F2 11 Tf 13 TL (WORK EXPERIENCE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 548.378 cm
+q
+.8 w
+1 J
+.043137 .239216 .568627 RG
+n 0 0 m 503.9055 0 l S
+Q
+Q
+q
+1 0 0 1 45.68504 533.178 cm
+q
+BT 1 0 0 1 0 2.2 Tm 12.2 TL /F2 10 Tf 0 0 0 rg (Software Developer - Java) Tj /F1 10 Tf ( | May 2025 - Present) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 520.978 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.2 Tm /F1 10 Tf 12.2 TL (Embware Technologies and Components, Chennai) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 518.978 cm
+Q
+q
+1 0 0 1 45.68504 495.378 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 15.6 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 55.68504 495.378 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.6 Tm /F1 10 Tf 11.8 TL (Designed and developed a Java desktop application for industrial measurement and automation using OOP,) Tj T* (Collections, multithreading and structured exception handling.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 471.778 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 15.6 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 55.68504 471.778 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.6 Tm /F1 10 Tf 11.8 TL (Integrated the application with industrial machines and PLCs over RS-232 serial communication with real-time) Tj T* (data polling for continuous, accurate data capture.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 448.178 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 15.6 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 55.68504 448.178 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.6 Tm /F1 10 Tf 11.8 TL (Implemented business logic and data validation, and performed CRUD operations on MySQL using SQL and) Tj T* (JDBC to maintain data integrity.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 424.578 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 15.6 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 55.68504 424.578 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.6 Tm /F1 10 Tf 11.8 TL (Applied a layered architecture \(UI, business logic, data access\) with MVC principles, improving maintainability) Tj T* (and code reuse.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 400.978 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 15.6 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 55.68504 400.978 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.6 Tm /F1 10 Tf 11.8 TL (Built real-time dashboards with dynamic gauges and meters to monitor live sensor data, improving operator) Tj T* (visibility.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 389.178 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 3.8 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 55.68504 389.178 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F1 10 Tf 11.8 TL (Generated measurement reports and audit logs for traceability, monitoring and compliance.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 371.178 cm
+q
+.043137 .239216 .568627 rg
+BT 1 0 0 1 0 2 Tm /F2 11 Tf 13 TL (PROJECTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 369.378 cm
+q
+.8 w
+1 J
+.043137 .239216 .568627 RG
+n 0 0 m 503.9055 0 l S
+Q
+Q
+q
+1 0 0 1 45.68504 354.178 cm
+q
+BT 1 0 0 1 0 2.2 Tm 12.2 TL /F2 10 Tf 0 0 0 rg (Open Bank - Full-Stack Digital Banking Platform) Tj /F1 10 Tf ( | React, Vite, Java, Spring Boot, JDBC, MySQL) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 341.978 cm
+q
+.043137 .239216 .568627 rg
+BT 1 0 0 1 0 2.2 Tm /F1 10 Tf 12.2 TL (github.com/SANJAYG-13/Digital-banking-system) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 339.978 cm
+Q
+q
+1 0 0 1 45.68504 316.378 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 15.6 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 55.68504 316.378 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.6 Tm /F1 10 Tf 11.8 TL (Designed and developed an end-to-end digital banking application with separate customer and administrator) Tj T* (portals, each with its own authentication and workflows.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 292.778 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 15.6 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 55.68504 292.778 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.6 Tm /F1 10 Tf 11.8 TL -0.075449 Tw (Implemented customer registration and login, JWT-based authentication, profile management, account creation,) Tj T* 0 Tw (balance viewing, transaction history, transfers and account statements.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 269.178 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 15.6 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 55.68504 269.178 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.6 Tm /F1 10 Tf 11.8 TL (Developed secure REST APIs and JDBC-based data access for customer, account, transaction and) Tj T* (administrative records.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 245.578 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 15.6 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 55.68504 245.578 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.6 Tm /F1 10 Tf 11.8 TL (Built admin operations including customer and account management, transaction monitoring, reports, settings) Tj T* (and audit logs, with backend safeguards for account status and transaction processing.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 221.978 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 15.6 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 55.68504 221.978 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.6 Tm /F1 10 Tf 11.8 TL (Created responsive interfaces with reusable React components, form validation, search, filters, pagination and) Tj T* (status feedback.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 198.378 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 15.6 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 55.68504 198.378 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.6 Tm /F1 10 Tf 11.8 TL (Tested REST APIs with Postman and Swagger, and supported maintenance with build and test verification, API) Tj T* (references and technical handover documentation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 195.378 cm
+Q
+q
+1 0 0 1 45.68504 183.178 cm
+q
+BT 1 0 0 1 0 2.2 Tm 12.2 TL /F2 10 Tf 0 0 0 rg (Movie Ticket Booking System) Tj /F1 10 Tf ( | Java, MySQL | ) Tj .043137 .239216 .568627 rg (github.com/SANJAYG-13/Movieproject) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 181.178 cm
+Q
+q
+1 0 0 1 45.68504 169.378 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 3.8 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 55.68504 169.378 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F1 10 Tf 11.8 TL (Built an online platform to browse movies, book tickets, manage payments and view booked tickets.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 151.378 cm
+q
+.043137 .239216 .568627 rg
+BT 1 0 0 1 0 2 Tm /F2 11 Tf 13 TL (EDUCATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 149.578 cm
+q
+.8 w
+1 J
+.043137 .239216 .568627 RG
+n 0 0 m 503.9055 0 l S
+Q
+Q
+q
+1 0 0 1 45.68504 134.378 cm
+q
+BT 1 0 0 1 0 2.2 Tm 12.2 TL /F2 10 Tf 0 0 0 rg (Master of Computer Applications \(MCA\), Distance Learning) Tj /F1 10 Tf ( | Expected 2027) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 122.178 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.2 Tm /F1 10 Tf 12.2 TL (University of Madras, Chennai \(In Progress\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 120.178 cm
+Q
+q
+1 0 0 1 45.68504 107.978 cm
+q
+BT 1 0 0 1 0 2.2 Tm 12.2 TL /F2 10 Tf 0 0 0 rg (B.Sc. Computer Science, CGPA: 8.32) Tj /F1 10 Tf ( | 2023) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 95.77795 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.2 Tm /F1 10 Tf 12.2 TL (Morappur Kongu Arts and Science College \(Periyar University\), Dharmapuri) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 77.77795 cm
+q
+.043137 .239216 .568627 rg
+BT 1 0 0 1 0 2 Tm /F2 11 Tf 13 TL (CERTIFICATIONS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 75.97795 cm
+q
+.8 w
+1 J
+.043137 .239216 .568627 RG
+n 0 0 m 503.9055 0 l S
+Q
+Q
+q
+1 0 0 1 45.68504 61.17795 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 3.8 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 55.68504 61.17795 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F1 10 Tf 11.8 TL (Full Stack Development \(Java, Spring Boot, MySQL, React JS\), Besant Technologies, 2024) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 49.37795 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 3.8 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 55.68504 49.37795 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F1 10 Tf 11.8 TL (Java Programming, Great Learning Academy, 2024) Tj T* ET
+Q
+Q
+ 
+
+q .043137 .239216 .568627 RG .5 w
+264.07 762.38 m 376.48 762.38 l S
+47.70 750.18 m 251.13 750.18 l S
+259.29 750.18 m 408.79 750.18 l S
+416.95 750.18 m 547.57 750.18 l S
+45.69 344.93 m 262.42 344.93 l S
+263.18 185.38 m 435.45 185.38 l S
+384.60 762.40 m 460.50 762.40 l S
+Q
+
+endstream
+endobj
+6 0 obj
+<<
+/F1 7 0 R
+/F2 8 0 R
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+>>
+endobj
+10 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (mailto\072gsanjay1326\100gmail\056com)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 264.0678 760.378 376.4778 772.378 ]
+/Subtype /Link
+/Type /Annot
+/F 4
+>>
+endobj
+11 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057www\056linkedin\056com\057in\057sanjay\055g\0555849662a7)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 47.70279 748.178 251.13279 760.178 ]
+/Subtype /Link
+/Type /Annot
+/F 4
+>>
+endobj
+12 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057SANJAYG\05513)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 259.29279 748.178 408.79279 760.178 ]
+/Subtype /Link
+/Type /Annot
+/F 4
+>>
+endobj
+13 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057sanjay26\056netlify\056app)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 416.95279 748.178 547.57279 760.178 ]
+/Subtype /Link
+/Type /Annot
+/F 4
+>>
+endobj
+14 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057SANJAYG\05513\057Digital\055banking\055system)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 45.68504 342.928 262.41504 355.128 ]
+/Subtype /Link
+/Type /Annot
+/F 4
+>>
+endobj
+15 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057SANJAYG\05513\057Movieproject)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 263.175 183.378 435.455 195.378 ]
+/Subtype /Link
+/Type /Annot
+/F 4
+>>
+endobj
+16 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 384.6 760.4 460.5 772.4 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (tel\072\053919025727757)
+>>
+/P 4 0 R
+/F 4
+>>
+endobj
+17 0 obj
+<<
+/Length 10501
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 45.68504 786.378 cm
+q
+.043137 .239216 .568627 rg
+BT 1 0 0 1 0 4 Tm /F2 20 Tf 24 TL 200.8328 0 Td (SANJAY G) Tj T* -200.8328 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.68504 772.378 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL 79.76326 0 Td (Software Developer | Java | Spring Boot | REST APIs | React | MySQL) Tj T* -79.76326 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.68504 760.178 cm
+q
+BT 1 0 0 1 0 2.2 Tm 89.06276 0 Td 12.2 TL /F1 10 Tf 0 0 0 rg (Chennai, Tamil Nadu, India | ) Tj .043137 .239216 .568627 rg (gsanjay1326@gmail.com) Tj 0 0 0 rg ( | +91-9025727757) Tj T* -89.06276 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.68504 747.978 cm
+q
+BT 1 0 0 1 0 2.2 Tm 2.01775 0 Td 12.2 TL /F1 10 Tf .043137 .239216 .568627 rg (LinkedIn: linkedin.com/in/sanjay-g-5849662a7) Tj 0 0 0 rg ( | ) Tj .043137 .239216 .568627 rg (GitHub: github.com/SANJAYG-13) Tj 0 0 0 rg ( | ) Tj .043137 .239216 .568627 rg (Portfolio: sanjay26.netlify.app) Tj T* -2.01775 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.68504 729.978 cm
+q
+.043137 .239216 .568627 rg
+BT 1 0 0 1 0 2 Tm /F2 11 Tf 13 TL (PROFESSIONAL SUMMARY) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 728.178 cm
+q
+.8 w
+1 J
+.043137 .239216 .568627 RG
+n 0 0 m 503.9055 0 l S
+Q
+Q
+q
+1 0 0 1 45.68504 676.378 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 38.8 Tm /F1 10 Tf 12.2 TL (Software Developer with 1.5 years of professional experience building production Java applications with JDBC) Tj T* (and MySQL, plus full-stack projects using Spring Boot, REST APIs, JWT authentication and React. Strong) Tj T* (foundation in OOP, collections, multithreading and layered architecture. Seeking a Software Developer role to) Tj T* (build scalable, secure and maintainable applications.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 658.378 cm
+q
+.043137 .239216 .568627 rg
+BT 1 0 0 1 0 2 Tm /F2 11 Tf 13 TL (TECHNICAL SKILLS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 656.578 cm
+q
+.8 w
+1 J
+.043137 .239216 .568627 RG
+n 0 0 m 503.9055 0 l S
+Q
+Q
+q
+1 0 0 1 45.68504 641.378 cm
+q
+BT 1 0 0 1 0 2.2 Tm 12.2 TL /F2 10 Tf 0 0 0 rg (Languages:) Tj /F1 10 Tf ( Java, SQL, JavaScript) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 616.978 cm
+q
+BT 1 0 0 1 0 14.4 Tm 12.2 TL /F2 10 Tf 0 0 0 rg (Backend:) Tj /F1 10 Tf ( Spring Boot, Spring Framework \(IoC, Dependency Injection\), REST APIs, JDBC, JWT Authentication,) Tj T* (API Testing, MVC, Exception Handling) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 604.778 cm
+q
+BT 1 0 0 1 0 2.2 Tm 12.2 TL /F2 10 Tf 0 0 0 rg (Frontend:) Tj /F1 10 Tf ( React.js, Vite, HTML5, CSS3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 592.578 cm
+q
+BT 1 0 0 1 0 2.2 Tm 12.2 TL /F2 10 Tf 0 0 0 rg (Database:) Tj /F1 10 Tf ( MySQL, Database Design, Query Writing) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 580.378 cm
+q
+BT 1 0 0 1 0 2.2 Tm 12.2 TL /F2 10 Tf 0 0 0 rg (Core Java:) Tj /F1 10 Tf ( OOP, Collections, Multithreading, Stream API) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 568.178 cm
+q
+BT 1 0 0 1 0 2.2 Tm 12.2 TL /F2 10 Tf 0 0 0 rg (Tools:) Tj /F1 10 Tf ( Git, GitHub, Maven, Postman, Swagger, IntelliJ IDEA) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 550.178 cm
+q
+.043137 .239216 .568627 rg
+BT 1 0 0 1 0 2 Tm /F2 11 Tf 13 TL (WORK EXPERIENCE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 548.378 cm
+q
+.8 w
+1 J
+.043137 .239216 .568627 RG
+n 0 0 m 503.9055 0 l S
+Q
+Q
+q
+1 0 0 1 45.68504 533.178 cm
+q
+BT 1 0 0 1 0 2.2 Tm 12.2 TL /F2 10 Tf 0 0 0 rg (Software Developer - Java) Tj /F1 10 Tf ( | May 2025 - Present) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 520.978 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.2 Tm /F1 10 Tf 12.2 TL (Embware Technologies and Components, Chennai) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 518.978 cm
+Q
+q
+1 0 0 1 45.68504 495.378 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 15.6 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 55.68504 495.378 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.6 Tm /F1 10 Tf 11.8 TL (Designed and developed a Java desktop application for industrial measurement and automation using OOP,) Tj T* (Collections, multithreading and structured exception handling.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 471.778 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 15.6 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 55.68504 471.778 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.6 Tm /F1 10 Tf 11.8 TL (Integrated the application with industrial machines and PLCs over RS-232 serial communication with real-time) Tj T* (data polling for continuous, accurate data capture.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 448.178 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 15.6 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 55.68504 448.178 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.6 Tm /F1 10 Tf 11.8 TL (Implemented business logic and data validation, and performed CRUD operations on MySQL using SQL and) Tj T* (JDBC to maintain data integrity.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 424.578 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 15.6 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 55.68504 424.578 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.6 Tm /F1 10 Tf 11.8 TL (Applied a layered architecture \(UI, business logic, data access\) with MVC principles, improving maintainability) Tj T* (and code reuse.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 400.978 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 15.6 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 55.68504 400.978 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.6 Tm /F1 10 Tf 11.8 TL (Built real-time dashboards with dynamic gauges and meters to monitor live sensor data, improving operator) Tj T* (visibility.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 389.178 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 3.8 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 55.68504 389.178 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F1 10 Tf 11.8 TL (Generated measurement reports and audit logs for traceability, monitoring and compliance.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 371.178 cm
+q
+.043137 .239216 .568627 rg
+BT 1 0 0 1 0 2 Tm /F2 11 Tf 13 TL (PROJECTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 369.378 cm
+q
+.8 w
+1 J
+.043137 .239216 .568627 RG
+n 0 0 m 503.9055 0 l S
+Q
+Q
+q
+1 0 0 1 45.68504 354.178 cm
+q
+BT 1 0 0 1 0 2.2 Tm 12.2 TL /F2 10 Tf 0 0 0 rg (Open Bank - Full-Stack Digital Banking Platform) Tj /F1 10 Tf ( | React, Vite, Java, Spring Boot, JDBC, MySQL) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 341.978 cm
+q
+.043137 .239216 .568627 rg
+BT 1 0 0 1 0 2.2 Tm /F1 10 Tf 12.2 TL (github.com/SANJAYG-13/Digital-banking-system) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 339.978 cm
+Q
+q
+1 0 0 1 45.68504 316.378 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 15.6 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 55.68504 316.378 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.6 Tm /F1 10 Tf 11.8 TL (Designed and developed an end-to-end digital banking application with separate customer and administrator) Tj T* (portals, each with its own authentication and workflows.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 292.778 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 15.6 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 55.68504 292.778 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.6 Tm /F1 10 Tf 11.8 TL -0.075449 Tw (Implemented customer registration and login, JWT-based authentication, profile management, account creation,) Tj T* 0 Tw (balance viewing, transaction history, transfers and account statements.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 269.178 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 15.6 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 55.68504 269.178 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.6 Tm /F1 10 Tf 11.8 TL (Developed secure REST APIs and JDBC-based data access for customer, account, transaction and) Tj T* (administrative records.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 245.578 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 15.6 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 55.68504 245.578 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.6 Tm /F1 10 Tf 11.8 TL (Built admin operations including customer and account management, transaction monitoring, reports, settings) Tj T* (and audit logs, with backend safeguards for account status and transaction processing.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 221.978 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 15.6 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 55.68504 221.978 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.6 Tm /F1 10 Tf 11.8 TL (Created responsive interfaces with reusable React components, form validation, search, filters, pagination and) Tj T* (status feedback.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 198.378 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 15.6 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 55.68504 198.378 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.6 Tm /F1 10 Tf 11.8 TL (Tested REST APIs with Postman and Swagger, and supported maintenance with build and test verification, API) Tj T* (references and technical handover documentation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 195.378 cm
+Q
+q
+1 0 0 1 45.68504 183.178 cm
+q
+BT 1 0 0 1 0 2.2 Tm 12.2 TL /F2 10 Tf 0 0 0 rg (Movie Ticket Booking System) Tj /F1 10 Tf ( | Java, MySQL | ) Tj .043137 .239216 .568627 rg (github.com/SANJAYG-13/Movieproject) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 181.178 cm
+Q
+q
+1 0 0 1 45.68504 169.378 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 3.8 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 55.68504 169.378 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F1 10 Tf 11.8 TL (Built an online platform to browse movies, book tickets, manage payments and view booked tickets.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 151.378 cm
+q
+.043137 .239216 .568627 rg
+BT 1 0 0 1 0 2 Tm /F2 11 Tf 13 TL (EDUCATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 149.578 cm
+q
+.8 w
+1 J
+.043137 .239216 .568627 RG
+n 0 0 m 503.9055 0 l S
+Q
+Q
+q
+1 0 0 1 45.68504 134.378 cm
+q
+BT 1 0 0 1 0 2.2 Tm 12.2 TL /F2 10 Tf 0 0 0 rg (Master of Computer Applications \(MCA\), Distance Learning) Tj /F1 10 Tf ( | Expected 2027) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 122.178 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.2 Tm /F1 10 Tf 12.2 TL (University of Madras, Chennai \(In Progress\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 120.178 cm
+Q
+q
+1 0 0 1 45.68504 107.978 cm
+q
+BT 1 0 0 1 0 2.2 Tm 12.2 TL /F2 10 Tf 0 0 0 rg (B.Sc. Computer Science, CGPA: 8.32) Tj /F1 10 Tf ( | 2023) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 95.77795 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.2 Tm /F1 10 Tf 12.2 TL (Morappur Kongu Arts and Science College \(Periyar University\), Dharmapuri) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 77.77795 cm
+q
+.043137 .239216 .568627 rg
+BT 1 0 0 1 0 2 Tm /F2 11 Tf 13 TL (CERTIFICATIONS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 75.97795 cm
+q
+.8 w
+1 J
+.043137 .239216 .568627 RG
+n 0 0 m 503.9055 0 l S
+Q
+Q
+q
+1 0 0 1 45.68504 61.17795 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 3.8 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 55.68504 61.17795 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F1 10 Tf 11.8 TL (Full Stack Development \(Java, Spring Boot, MySQL, React JS\), Besant Technologies, 2024) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 49.37795 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 3.8 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 55.68504 49.37795 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F1 10 Tf 11.8 TL (Java Programming, Great Learning Academy, 2024) Tj T* ET
+Q
+Q
+ 
+
+
+endstream
+endobj
+xref
+0 18
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000113 00000 n 
+0000000178 00000 n 
+0000000439 00000 n 
+0000011265 00000 n 
+0000011306 00000 n 
+0000011413 00000 n 
+0000011525 00000 n 
+0000011546 00000 n 
+0000011739 00000 n 
+0000011969 00000 n 
+0000012174 00000 n 
+0000012375 00000 n 
+0000012611 00000 n 
+0000012828 00000 n 
+0000013006 00000 n 
+trailer
+<<
+/Size 18
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+23561
+%%EOF
